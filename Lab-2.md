@@ -4,7 +4,8 @@ Lab 2
 https://www.youtube.com/watch?v=kd8VSwbmLV8&feature=youtu.be
 
 ### Sources Code Sang Ly - ID 5
-https://github.com/Sang-Ly/Lab-2/blob/master/Lab%202
+https://github.com/Sang-Ly/Lab-2/blob/master/Lab%202%20-%20Node%20Red
+https://github.com/Sang-Ly/Lab-2/blob/master/Lab%202%20-%20Arduino
 
 ### Chukka,Murali Krishna Sai - ID 2 -- WIKI
 https://github.com/chkrish9/CS5590-IoT-Lab/wiki/Lab2
