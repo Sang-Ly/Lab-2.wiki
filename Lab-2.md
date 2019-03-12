@@ -12,7 +12,7 @@ The approach that we followed to complete our Lab 2 task were to integrate one o
 ### Workflow
 For our Lab 2 project we integrate each component separately before we merge them together. This allow us to debug any issue before merging because debugging one item is more manageable than trying to figure multiple issue. For our first component, which was the light sensor. We connect the light sensor with our Arudino board and Arudino program. From there we transfer the data from our light sensor onto Node Red. And on Node Red we were able to display a visualization to the user. When we were satisfy with the result from our light sensor. We moved onto integrating the temperature sensor. We used the same approach as we did with our light sensor. First we connected the barometer with our Arduino and from the Arduino we transfer our temperature data to Node Red and from there we created a visualization displaying the temperature and temperature changes to the user.
 
-###Circuit Diagram
+### Circuit Diagram
 **Barometer sensor**  
 <a href="http://tinypic.com?ref=68vhc4" target="_blank"><img src="http://i68.tinypic.com/68vhc4.png" border="0" alt="Image and video hosting by TinyPic"></a>  
 This circuit diagram is how we connect our hardware component for our barometer sensor to measure atmospheric pressure. We first connected the barometer to the power sources and Arduino.    
