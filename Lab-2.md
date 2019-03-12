@@ -3,8 +3,14 @@ Lab 2
 ### Video
 https://www.youtube.com/watch?v=kd8VSwbmLV8&feature=youtu.be
 
-### Sources Code
+### Sources Code Sang Ly - ID 5
 https://github.com/Sang-Ly/Lab-2/blob/master/Lab%202
+
+### Chukka,Murali Krishna Sai - ID 2
+https://github.com/chkrish9/CS5590-IoT-Lab/wiki/Lab2
+
+### Gulnoza Khakimova - ID 3
+https://github.com/Gnkhakimova/CS5590-IoT/wiki/Lab-2
 
 ### Introduction
 
