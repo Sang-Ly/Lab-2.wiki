@@ -13,6 +13,18 @@ The approach that we followed to complete our Lab 2 task were to integrate one o
 For our Lab 2 project we integrate each component separately before we merge them together. This allow us to debug any issue before merging because debugging one item is more manageable than trying to figure multiple issue. For our first component, which was the light sensor. We connect the light sensor with our Arudino board and Arudino program. From there we transfer the data from our light sensor onto Node Red. And on Node Red we were able to display a visualization to the user. When we were satisfy with the result from our light sensor. We moved onto integrating the temperature sensor. We used the same approach as we did with our light sensor. First we connected the barometer with our Arduino and from the Arduino we transfer our temperature data to Node Red and from there we created a visualization displaying the temperature and temperature changes to the user.
 
 ###Circuit Diagram
+**Barometer sensor**  
+<a href="http://tinypic.com?ref=68vhc4" target="_blank"><img src="http://i68.tinypic.com/68vhc4.png" border="0" alt="Image and video hosting by TinyPic"></a>  
+This circuit diagram is how we connect our hardware component for our barometer sensor to measure atmospheric pressure. We first connected the barometer to the power sources and Arduino.    
+
+**Dust sensor**  
+<a href="http://tinypic.com?ref=vyt6w4" target="_blank"><img src="http://i65.tinypic.com/vyt6w4.jpg" border="0" alt="Image and video hosting by TinyPic"></a>  
+This circuit diagram is how we connect our hardware component for our Dust sensor to measure surrounding dust particle. We first connected our sensor to a power sources and to the Arduino.    
+
+**Light sensor**      
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-3/Screenshots/Light%20sensor.JPG?raw=true)  
+This circuit diagram is how we connect our hardware component for our Light Sensor to detect the surrounding brightness. First connected the Light Sensor to the power sources and Arduino. 
+
 ###Parameter
 For this in class project (Lab 2) we had to include the visualization from Node Red. And from Node Red we also included the Serial In to establish a connection with Arudino and we also included the Twitter Node. With the Twitter Node we are able to send our temperature and light sensor data straight onto our Twitter account post. The other parameter we had to include were the Barometer which we used for getting the temperature and light sensor which we used to get our light data.
 
